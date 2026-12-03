@@ -1,0 +1,24 @@
+[project]
+name = "michael-kearns-sba-927"
+version = "0.1.0"
+description = "Business text analytics NLP pipeline using NLTK, spaCy, and Hugging Face Transformers for preprocessing, NER, POS tagging, and sentiment analysis."
+readme = "README.md"
+authors = [
+    { name = "MichaelKearns568", email = "mkaipromptengineeringps@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "nltk>=3.10.4",
+    "numpy>=2.5.5",
+    "pip>=26.3",
+    "spacy>=3.8.18",
+    "torch>=2.15.0",
+    "transformers>=5.25.1",
+]
+
+[project.scripts]
+michael-kearns-sba-927 = "michael_kearns_sba_927:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
